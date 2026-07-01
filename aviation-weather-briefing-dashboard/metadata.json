@@ -1,6 +1,0 @@
-{
-  "name": "Aviation Weather Briefing Dashboard",
-  "description": "A comprehensive dashboard for pilots to query, decode, and analyze METAR/TAF weather at departure and destination airports. Includes dynamic crosswind calculators, runway analysis, and automated pre-flight safety briefings powered by Gemini.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
